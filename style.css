@@ -1,0 +1,99 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:linear-gradient(to right,#4facfe,#00f2fe);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.container-box{
+  width:100%;
+  max-width:450px;
+  background:#fff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+  font-weight:bold;
+  color:#333;
+}
+
+.error{
+  color:red;
+  font-size:14px;
+}
+
+.success{
+  border:2px solid green !important;
+}
+
+.failure{
+  border:2px solid red !important;
+}
+
+.toggle-password{
+  position:absolute;
+  top:38px;
+  right:15px;
+  cursor:pointer;
+  user-select:none;
+}
+
+.hidden{
+  display:none;
+}
+
+.travel-page{
+  text-align:center;
+  color:white;
+}
+
+.travel-page h1{
+  font-size:3rem;
+  font-weight:bold;
+}
+
+.travel-page p{
+  font-size:1.2rem;
+  margin:20px 0;
+}
+
+/* Tablet */
+
+@media(max-width:1024px){
+
+  .container-box{
+    max-width:400px;
+  }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+  .container-box{
+    padding:20px;
+  }
+
+  .travel-page h1{
+    font-size:2rem;
+  }
+
+  .travel-page p{
+    font-size:1rem;
+  }
+
+}
